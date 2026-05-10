@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Aplikasi Keuangan</title>
+<link rel="stylesheet" href="ya2.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2>💰 Aplikasi Keuangan</h2>
+
+    <input id="pemasukan" placeholder="Pemasukan">
+
+    <input id="tab" placeholder="Tabungan (%)">
+    <input id="keb" placeholder="Kebutuhan (%)">
+
+    <button onclick="hitung()">Hitung</button>
+
+    <input id="pakai" placeholder="Pakai (Rp)">
+    
+    <select id="kategori">
+        <option>Tabungan</option>
+        <option>Kebutuhan</option>
+    </select>
+
+    <button onclick="proses()">Proses</button>
+
+    <button onclick="laporanBulanan()">Laporan Bulanan</button>
+
+    <button onclick="resetData()">Reset Bulanan</button>
+
+    <div class="summary">
+        <div>
+            <p>Total Pakai</p>
+            <h3 id="totalPakai">Rp 0</h3>
+        </div>
+        <div>
+            <p>Total Sisa</p>
+            <h3 id="totalSisa">Rp 0</h3>
+        </div>
+    </div>
+
+    <div id="history"></div>
+
+    <div id="laporan"></div>
+
+</div>
+
+<script src="ya2.js"></script>
+</body>
+</html>
